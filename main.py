@@ -20,7 +20,6 @@ for url in urls:
 
 keys = ['greetings', 'farewells', 'thanks']
 dictionary_of_all_phrases = dict(zip(keys, list_of_phrases_all))
-print(dictionary_of_all_phrases)
 
     #Greetings
 intents = {"greetings":{"patterns":dictionary_of_all_phrases["greetings"],"responses":["Hello","Hi","Hi there","Hello there","Hello, how are you?","Hi, how are you?","Nice to see you.","It’s nice to see you.","Hello, nice to see you."]},
@@ -29,3 +28,7 @@ intents = {"greetings":{"patterns":dictionary_of_all_phrases["greetings"],"respo
     #thank-you
            "thank-you":{"Patterns":dictionary_of_all_phrases["thanks"],"responses":["You're welcome", "No problem", "My pleasure", "Glad to help", "Anytime", "Not at all", "Happy to help", "Of course", "Don’t mention it", "Sure thing"]}
            }
+
+
+for key,value in intents.items():
+    print(key,"--->",value)
