@@ -21,3 +21,11 @@ for url in urls:
 keys = ['greetings', 'farewells', 'thanks']
 dictionary_of_all_phrases = dict(zip(keys, list_of_phrases_all))
 print(dictionary_of_all_phrases)
+
+    #Greetings
+intents = {"greetings":{"patterns":dictionary_of_all_phrases["greetings"],"responses":["Hello","Hi","Hi there","Hello there","Hello, how are you?","Hi, how are you?","Nice to see you.","It’s nice to see you.","Hello, nice to see you."]},
+    #farewells
+           "farewells":{"patterns":dictionary_of_all_phrases["farewells"],"responses":["Goodbye","Bye","Bye-bye","See you","Take care","See you later","Have a good day","It was nice seeing you","Nice seeing you","Thanks, goodbye","Goodbye, take care","Have a great day","Enjoy the rest of your day","See you next time"]},
+    #thank-you
+           "thank-you":{"Patterns":dictionary_of_all_phrases["thanks"],"responses":["You're welcome", "No problem", "My pleasure", "Glad to help", "Anytime", "Not at all", "Happy to help", "Of course", "Don’t mention it", "Sure thing"]}
+           }
